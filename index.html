@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>何侑臻 Sophia Ho</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Noto+Sans+TC:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a resume read by a hiring panel, dense and ordered
+   IDEA a career ledger: one ruled timeline band shows the move from audit to AI projects
+   PICTURE full-width time-scale band 2017–2026, a lane per career phase, green field
+   COLOUR white ground, ink #0b0b10, signal green #00a862 band, mist #eafaf2; night #07130d
+   TYPE Space Grotesk + Noto Sans TC for headings, Inter + Noto Sans TC for text
+   LAYOUT name across the top, band with timeline and figure row beneath, then sections in two columns; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0f0d);--ink:light-dark(#0b0b10,#eef3f0);--soft:light-dark(#4a4d55,#a9b4ae);--rule:light-dark(#e2e5e3,#24302a);--mist:light-dark(#eafaf2,#0f1d16);--band:light-dark(#00a862,#07130d);--bandInk:light-dark(#0b0b10,#e6f5ec);--accent:light-dark(#00804a,#3fd08e);--b1:light-dark(rgba(11,11,16,.78),#55625b);--b2:light-dark(rgba(11,11,16,.42),#3a4740);--b3:light-dark(#ffffff,#00a862);--b4:light-dark(rgba(255,255,255,.55),#1f6b48)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,"Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk","Noto Sans TC",sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.top{padding-bottom:28px}
+.top h1{font-size:clamp(36px,6vw,52px);font-weight:700;text-wrap:balance}
+.top h1 span{font-weight:500;color:var(--soft)}
+.role{font-family:"Space Grotesk","Noto Sans TC",sans-serif;font-size:clamp(18px,2.4vw,22px);font-weight:500;margin:10px 0 18px}
+.intro{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:start}
+.intro p{margin:0 0 12px;max-width:68ch}
+.tags{display:flex;flex-wrap:wrap;gap:8px;align-content:start}
+.tags span{background:var(--mist);border-radius:999px;padding:6px 14px;font-size:14px;white-space:nowrap}
+.career{background:var(--band);color:var(--bandInk)}
+.career h2{font-size:22px;margin-bottom:6px}
+.career .sub{margin:0 0 22px;font-size:15px}
+.lane{display:grid;grid-template-columns:9em minmax(0,1fr);gap:14px;align-items:center;margin-bottom:10px}
+.lane b{font-size:14px;font-weight:600}
+.track{position:relative;height:40px;border-radius:4px;background:light-dark(rgba(255,255,255,.16),rgba(255,255,255,.04))}
+.bar{position:absolute;top:0;bottom:0;border-radius:4px;display:flex;align-items:center;padding:0 10px;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden}
+.bar.t1{background:var(--b1);color:#fff}
+.bar.t2{background:var(--b2);color:light-dark(#0b0b10,#fff)}
+.bar.t3{background:var(--b3);color:light-dark(#0b0b10,#04120b)}
+.bar.t4{background:var(--b4);color:light-dark(#0b0b10,#fff)}
+.ticks{display:grid;grid-template-columns:9em minmax(0,1fr);gap:14px}
+.ticks div{position:relative;height:22px;font-size:13px}
+.ticks i{position:absolute;font-style:normal;transform:translateX(-50%)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:0;margin-top:28px;border-top:1px solid light-dark(rgba(11,11,16,.25),rgba(255,255,255,.15))}
+.figs div{padding:16px 16px 0 0}
+.figs strong{display:block;font-family:"Space Grotesk",sans-serif;font-size:clamp(34px,5vw,44px);line-height:1}
+.figs span{font-size:14px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav .scroll{display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px);max-width:1240px;margin:0 auto}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:15px;padding:14px 12px;min-height:44px;border-bottom:2px solid transparent}
+nav a:hover,nav a:focus-visible{border-bottom-color:var(--accent);outline:none}
+section{border-bottom:1px solid var(--rule)}
+section h2{font-size:clamp(26px,3.4vw,32px);margin-bottom:24px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr));gap:0 40px}
+.skills div{border-top:1px solid var(--rule);padding:14px 0}
+.skills h3{font-size:17px;margin-bottom:4px}
+.skills p{margin:0;color:var(--soft);font-size:15px}
+.job{display:grid;grid-template-columns:15em minmax(0,1fr);gap:32px;border-top:1px solid var(--rule);padding:24px 0}
+.job:first-of-type{border-top:0;padding-top:0}
+.job h3{font-size:20px}
+.job .meta{color:var(--soft);font-size:15px;margin-top:6px}
+.job .when{font-family:"Space Grotesk",sans-serif;font-weight:500;white-space:nowrap;color:var(--accent);display:block;margin-top:8px}
+.job ul{margin:0;padding-left:1.2em}
+.job li{margin-bottom:6px}
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:20px}
+.proj{background:var(--mist);border-radius:8px;padding:22px}
+.proj h4{font-family:"Space Grotesk","Noto Sans TC",sans-serif;font-size:18px;margin:0;line-height:1.3}
+.proj .en{font-size:14px;color:var(--soft);margin:2px 0 10px}
+.proj .dom{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.proj .dom span{font-size:13px;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:2px 10px;white-space:nowrap}
+.proj ul{margin:0;padding-left:1.2em;font-size:15px}
+.proj li{margin-bottom:5px}
+.other{margin:18px 0 0;font-size:15px}
+.small{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.small h3{font-size:18px;margin-bottom:8px}
+.small p,.small ul{margin:0;font-size:15px}
+.small ul{padding-left:1.2em}
+.letter{max-width:70ch}
+.letter p{margin:0 0 14px}
+footer{padding:28px max(5vw,16px);color:var(--soft);font-size:14px;text-align:start}
+@media screen and (max-width:900px){.intro{grid-template-columns:1fr}.job{grid-template-columns:1fr;gap:10px}.small{grid-template-columns:1fr;gap:24px}}
+@media screen and (max-width:700px){.projects{grid-template-columns:1fr}}
+@media screen and (max-width:600px){.lane,.ticks{grid-template-columns:minmax(0,1fr);gap:4px}.ticks div:first-child{display:none}.lane{margin-bottom:12px}.track{height:34px}.bar{padding:0 6px;font-size:12px}}
+@media screen and (prefers-reduced-motion:no-preference){.bar{animation:grow .7s ease-out both;transform-origin:left}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}}
+
+/* ===== 列印／輸出 PDF 專用 ===== */
+@page{size:A4;margin:12mm 13mm}
+@media print{
+  :root,:root[data-theme=dark]{color-scheme:light}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact;animation:none!important;transition:none!important}
+  html{scroll-padding-top:0}
+  body{font-size:10pt;line-height:1.55;overflow:visible}
+  .wrap{max-width:none}
+  .band{padding:16pt 0}
+  nav{display:none}
+  section{border-bottom:1px solid var(--rule)}
+  section h2{font-size:15pt;margin-bottom:10pt}
+  h2,h3,h4{break-after:avoid;page-break-after:avoid}
+  p,li{orphans:3;widows:3}
+
+  /* 頁首 */
+  .top{padding-top:0;padding-bottom:12pt}
+  .top h1{font-size:24pt}
+  .role{font-size:12pt;margin:4pt 0 10pt}
+  .intro{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18pt}
+  .intro p{margin-bottom:6pt}
+  .tags{gap:5pt}
+  .tags span{font-size:8.5pt;padding:2pt 9pt}
+
+  /* 職涯時間軸：圓角綠色區塊，整塊不拆頁 */
+  .career{padding:14pt 16pt;border-radius:6px;break-inside:avoid;page-break-inside:avoid}
+  .career h2{font-size:13pt;margin-bottom:2pt}
+  .career .sub{font-size:8.5pt;margin-bottom:10pt}
+  .lane{grid-template-columns:8em minmax(0,1fr);gap:10pt;margin-bottom:5pt}
+  .lane b{font-size:8.5pt}
+  .track{height:22pt}
+  .bar{font-size:8pt;padding:0 5pt;transform:none;overflow:visible}
+  .bar.t4{justify-content:flex-end}
+  .ticks{grid-template-columns:8em minmax(0,1fr);gap:10pt}
+  .ticks div{height:14pt;font-size:8pt}
+  .ticks i.odd{display:inline!important}
+  .figs{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:12pt}
+  .figs div{padding:8pt 8pt 0 0}
+  .figs strong{font-size:22pt}
+  .figs span{font-size:8.5pt;line-height:1.35;display:block;margin-top:2pt}
+
+  /* 核心能力 */
+  .skills{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24pt}
+  .skills div{padding:7pt 0;break-inside:avoid;page-break-inside:avoid}
+  .skills h3{font-size:10.5pt;margin-bottom:2pt}
+  .skills p{font-size:9pt}
+
+  /* 工作經歷：每段經歷不拆頁 */
+  .job{grid-template-columns:12em minmax(0,1fr);gap:18pt;padding:12pt 0;break-inside:avoid;page-break-inside:avoid}
+  .job h3{font-size:11pt}
+  .job .meta{font-size:9pt;margin-top:3pt}
+  .job .when{font-size:9.5pt;margin-top:4pt}
+  .job li{margin-bottom:3pt}
+
+  /* 代表專案：卡片不拆頁 */
+  #projects{break-before:page;page-break-before:always}
+  .projects{grid-template-columns:repeat(2,minmax(0,1fr));gap:12pt;margin-top:10pt}
+  .proj{padding:12pt 13pt;break-inside:avoid;page-break-inside:avoid}
+  .proj h4{font-size:11pt}
+  .proj .en{font-size:8.5pt;margin:1pt 0 6pt}
+  .proj .dom{gap:4pt;margin-bottom:7pt}
+  .proj .dom span{font-size:8pt;padding:0 7pt}
+  .proj ul{font-size:9pt}
+  .proj li{margin-bottom:3pt}
+  .other{font-size:9.5pt;margin-top:10pt}
+
+  /* 學歷／語言、求職動機 */
+  .small{grid-template-columns:repeat(3,minmax(0,1fr));gap:18pt;break-inside:avoid;page-break-inside:avoid}
+  .small h3{font-size:11pt;margin-bottom:4pt}
+  .small p,.small ul{font-size:9.5pt}
+  #why{break-inside:avoid;page-break-inside:avoid;border-bottom:0}
+  .letter{max-width:none}
+  .letter p{margin-bottom:7pt}
+  footer{padding:10pt 0 0;font-size:8.5pt;border-top:1px solid var(--rule)}
+}
+</style>
+</head>
+<body>
+
+<header class="band top">
+  <div class="wrap">
+    <h1>何侑臻 <span>Sophia Ho</span></h1>
+    <p class="role">AI 應用專案管理｜數位轉型｜企業需求分析</p>
+    <div class="intro">
+      <div>
+        <p>兼具 AI 軟體專案管理、企業財務管理與四大會計師事務所審計背景的專案經理。曾同時管理 5 個 AI 與軟體應用專案，負責從需求訪談、流程規劃、開發管理到上線驗收的完整流程，並參與政府標案作業。</p>
+        <p>過去擔任金融服務業主辦會計，直接向總經理報告，熟悉企業預算、內控與 ERP 系統，能從營運與成本角度評估科技導入的可行性與效益，擔任企業需求方與技術供給方之間的橋樑。</p>
+      </div>
+      <div class="tags">
+        <span>AI 專案管理</span><span>Agile／Jira</span><span>需求訪談</span><span>系統流程圖</span><span>Figma Wireframe</span><span>UAT 驗收</span><span>政府標案</span><span>預算與成本控管</span><span>內部控制</span><span>ERP</span><span>英文溝通</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="band career">
+  <div class="wrap">
+    <h2>從審計、財會到 AI 專案管理</h2>
+    <p class="sub">2017–2026 職涯時間軸，依實際任職期間比例繪製</p>
+    <div id="lanes"></div>
+    <div class="ticks"><div></div><div id="ticks"></div></div>
+    <div class="figs">
+      <div><strong>5</strong><span>個 AI 與軟體專案同時管理</span></div>
+      <div><strong>5</strong><span>位工程師協作開發</span></div>
+      <div><strong>2</strong><span>套代表系統正式上線並完成驗收</span></div>
+      <div><strong>KPMG</strong><span>四大會計師事務所審計經歷</span></div>
+    </div>
+  </div>
+</div>
+
+<nav aria-label="頁面導覽"><div class="scroll">
+  <a href="#skills">核心能力</a><a href="#work">工作經歷</a><a href="#projects">代表專案</a><a href="#edu">學歷與語言</a><a href="#why">求職動機</a>
+</div></nav>
+
+<section class="band" id="skills"><div class="wrap">
+  <h2>核心能力</h2>
+  <div class="skills" id="skillList"></div>
+</div></section>
+
+<section class="band" id="work"><div class="wrap">
+  <h2>工作經歷</h2>
+  <div id="jobs"></div>
+</div></section>
+
+<section class="band" id="projects"><div class="wrap">
+  <h2>代表專案</h2>
+  <p style="margin:0;color:var(--soft)">櫻特森系統整合任內，負責需求規劃至正式交付的完整生命週期。</p>
+  <div class="projects" id="projList"></div>
+  <p class="other"><strong>其他專案：</strong>AI 反詐騙應用、AI 智能客服、AI 軟硬體整合</p>
+</div></section>
+
+<section class="band" id="edu"><div class="wrap small">
+  <div>
+    <h3>學歷</h3>
+    <p>實踐大學 會計學系 學士<br>Bachelor of Business Administration in Accounting<br><span style="color:var(--soft)">2013–2017</span></p>
+  </div>
+  <div>
+    <h3>專業進修</h3>
+    <p>stanCode Python 程式設計 SC001／SC101<br><span style="color:var(--soft)">2021</span></p>
+  </div>
+  <div>
+    <h3>語言</h3>
+    <ul><li>中文：母語</li><li>英文：海外遠端工作，可進行英文商務溝通與簡報</li></ul>
+  </div>
+</div></section>
+
+<section class="band" id="why"><div class="wrap">
+  <h2>求職動機</h2>
+  <div class="letter">
+    <p>在櫻特森擔任專案經理期間，我發現 AI 專案最大的挑戰往往不在技術，而在需求本身：許多客戶想導入 AI，卻還沒想清楚要解決哪個營運問題。因此我的工作很大一部分，是陪客戶釐清問題，再把需求拆解成工程師能開發、客戶能驗收的具體功能。</p>
+    <p>在 KPMG 擔任審計員以及在亨達證券擔任主辦會計的經驗，讓我習慣從流程、成本與內控的角度看事情，也能站在管理者的立場，評估導入新系統或新技術是否值得。轉任專案經理後，我進一步學會與工程團隊溝通，把想法真正落實成系統。</p>
+    <p>資策會數位轉型研究所長期協助產業導入新科技，需要同時理解企業需求與技術的人。我希望運用 AI 專案管理、政府標案與營運分析的經驗，參與數位轉型與 AI 應用計畫的規劃與執行，幫助企業把科技導入轉化為看得見的成果。同時，我也期待在跨產業的專案中，持續累積 AI 與產業分析的專業。</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">何侑臻 Sophia Ho｜應徵資策會數位轉型研究所 專案經理</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const START=2017,SPAN=10;
+const pos=(y,m)=>((y+(m-1)/12)-START)/SPAN*100;
+const lanes=[
+  {name:'審計',t:'t1',items:[['德裕','2017',3,'2018',2],['立本',2019,1,2019,8],['君悅',2019,9,2019,11],['KPMG',2019,12,2020,12]]},
+  {name:'財會管理與教學',t:'t2',items:[['東吳大學',2021,8,2022,8],['亨達證券 主辦會計',2022,9,2024,4]]},
+  {name:'AI 科技專案',t:'t3',items:[['櫻特森 專案經理',2024,7,2026,3]]},
+  {name:'遠端兼職',t:'t4',items:[['Therapursuit',2026,2,2026,12]]}
+];
+document.getElementById('lanes').innerHTML=lanes.map(l=>`<div class="lane"><b>${esc(l.name)}</b><div class="track">${l.items.map(([n,y1,m1,y2,m2])=>{const a=pos(+y1,m1),b=pos(+y2,m2+1);const w=b-a;return `<div class="bar ${l.t}" style="left:${a}%;width:${w}%" title="${esc(n)} ${y1}/${String(m1).padStart(2,'0')}–${y2}/${String(m2).padStart(2,'0')}">${w>=9?esc(n):''}</div>`}).join('')}</div></div>`).join('');
+const tk=[];for(let y=START;y<=START+SPAN;y+=1){tk.push(y)}
+document.getElementById('ticks').innerHTML=tk.map((y,i)=>`<i style="left:${(y-START)/SPAN*100}%;${i===0?'transform:none':''}${y===START+SPAN?';transform:translateX(-100%)':''}" class="${i%2?'odd':''}">${y}</i>`).join('');
+const mq=matchMedia('(max-width:600px)');
+const thin=()=>{document.querySelectorAll('#ticks i.odd').forEach(e=>e.style.display=mq.matches?'none':'')};
+thin();mq.addEventListener('change',thin);
+
+const skills=[
+  ['專案管理','多專案並行、時程與甘特圖、工時與成本估算、Agile／Scrum、Jira'],
+  ['需求與流程分析','客戶需求訪談、企業流程分析、系統流程圖、Wireframe（Figma）、技術可行性評估'],
+  ['AI 與系統導入','AI 應用規劃（數位健康、反詐騙、智能客服）、第三方 API 串接、SDLC、UAT 驗收'],
+  ['政府專案與治理','政府標案文件、內部控制、法規遵循、醫療敏感資料處理'],
+  ['營運與財務分析','預算編製與差異分析、成本控管、現金流量預測、ERP（鼎新、SAP、Oracle）'],
+  ['溝通與簡報','客戶簡報與系統展示、會議主持、跨部門協調、海外客戶英文遠端協作']
+];
+document.getElementById('skillList').innerHTML=skills.map(([h,p])=>`<div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
+
+const jobs=[
+  {co:'Therapursuit（澳洲心理健康服務機構）',role:'遠端行政支援 Administrative Support',when:'2026/02–至今（兼職）',b:[
+    '以 Splose、Google Workspace、Tyro 處理預約、轉介、發票與付款流程。',
+    '處理醫療敏感個人資料，實際落實資料隱私管理。',
+    '在全英文環境中與心理師、客戶及外部醫療機構遠端協作。']},
+  {co:'櫻特森系統整合股份有限公司',role:'專案經理 Project Manager',when:'2024/07–2026/03',b:[
+    '同時管理 5 個軟體及 AI 應用相關專案，協調 5 位工程師的開發任務，直接向公司主管報告專案進度。',
+    '獨立主持客戶需求會議，分析企業營運流程及產品使用情境，將商業需求轉化為系統流程圖、Figma Wireframe 及功能需求。',
+    '運用 Agile 迭代式開發模式，透過 Jira 進行每週任務分配、功能優先順序安排及開發進度追蹤。',
+    '製作專案時程表及甘特圖，與工程團隊確認技術可行性及開發工時，參與專案報價與成本估算。',
+    '擔任國內外客戶與工程團隊之間的主要溝通窗口，協調商業需求、技術限制及專案交付時程。',
+    '獨立進行客戶簡報及系統功能展示，參與系統功能測試及使用者驗收測試（UAT）。',
+    '負責系統上線時程、客戶驗收會議及後續維護需求，推動專案從需求規劃至正式交付。',
+    '參與政府標案文件準備及提案相關作業。']},
+  {co:'亨達證券投資顧問股份有限公司',role:'主辦會計',when:'2022/09–2024/04',b:[
+    '負責公司整體財會管理，直接向總經理報告，管理 2 人財會團隊。',
+    '編製年度預算，執行差異分析與成本控管，提供管理階層決策建議。',
+    '管理鼎新／SAP／Oracle 會計系統，參與系統導入或改善與作業流程優化。',
+    '建立與維護內部控制制度，負責金管會等主管機關申報，配合金融檢查。',
+    '負責資金調度與現金流量預測，並擔任外部會計師查核的主要窗口。']},
+  {co:'東吳大學會計學系',role:'專任助教',when:'2021/08–2022/08',b:[
+    '支援會計專業課程與教學行政，負責跨單位溝通協調。']},
+  {co:'KPMG 安侯建業聯合會計師事務所',role:'高級審計員 Senior Auditor',when:'2019/12–2020/12',b:[
+    '執行財務報表查核，分析客戶營運模式、商業流程與內部控制，評估財務及營運風險。',
+    '與客戶財務及管理團隊溝通查核發現，撰寫專業報告。']},
+  {co:'其他經歷',role:'',when:'2017–2019',b:[
+    '台北君悅酒店｜Revenue Auditor｜2019/09–2019/11',
+    '立本台灣聯合會計師事務所｜Auditor｜2019/01–2019/08',
+    '德裕會計師事務所｜Audit Intern｜2017/03–2018/02']}
+];
+document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div><h3>${esc(j.co)}</h3>${j.role?`<div class="meta">${esc(j.role)}</div>`:''}<span class="when">${esc(j.when)}</span></div><ul>${j.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+
+const projs=[
+  {t:'清真認證管理系統',en:'Halal Certification Management System',d:['企業流程數位化','認證管理','系統導入'],b:[
+    '參與完整專案生命週期，涵蓋需求分析、系統規劃、開發協調、功能測試、正式上線及結案驗收。',
+    '將既有認證作業流程轉化為數位化管理流程，涵蓋申請作業、文件審核、勘廠管理、內部審議及統計功能。',
+    '協調客戶與工程團隊，確認系統需求、功能規格及開發進度。',
+    '追蹤系統測試、功能調整及問題修正，推動系統正式上線並完成結案驗收。']},
+  {t:'香港 SLIME 健康遊戲化應用',en:'Health Gamification & AI Consultation System',d:['數位健康','AI 應用','遊戲化設計','跨境軟體開發'],b:[
+    '參與香港客戶的創新數位健康產品開發，結合遊戲互動機制與 AI 智能問診功能，提升使用者參與度，引導使用者達成健康管理目標。',
+    '參與產品需求分析及功能規劃，將健康管理需求轉化為遊戲互動情境與系統功能。',
+    '協調病患基本資料管理、線上症狀填寫、AI 智能問診、問診紀錄管理及問診報告生成等功能開發。',
+    '協調多語言介面及第三方 API 串接需求，確認產品功能與技術可行性。',
+    '擔任海外客戶與工程團隊之間的主要溝通窗口，追蹤開發進度、系統測試及功能調整。',
+    '參與從需求規劃至系統交付的完整專案生命週期，系統已正式上線並完成客戶驗收。']}
+];
+document.getElementById('projList').innerHTML=projs.map(p=>`<article class="proj"><h4>${esc(p.t)}</h4><p class="en">${esc(p.en)}</p><div class="dom">${p.d.map(x=>`<span>${esc(x)}</span>`).join('')}</div><ul>${p.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></article>`).join('');
+}
+</script>
+</body>
+</html>
